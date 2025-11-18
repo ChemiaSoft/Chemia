@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Command line suite]">
+  <test thread-count="5" name="Command line test(failed)">
+    <classes>
+      <class name="com.chemia.analytical.base.etoetests.TestDataCreation">
+        <methods>
+          <include name="driverSetupAndLaunchAppication"/>
+          <include name="TC_chemia_5_1_validate_ard_tl_new_form_creation"/>
+          <include name="TC_chemia_5_1_validate_analytical_experiment_template_creation_and_submit_for_approval"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.chemia.analytical.base.etoetests.TestDataCreation -->
+    </classes>
+  </test> <!-- Command line test(failed) -->
+</suite> <!-- Failed suite [Command line suite] -->

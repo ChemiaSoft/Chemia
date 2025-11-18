@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="5" total="6" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-18T14:24:51 IST" name="Default suite" finished-at="2025-06-18T14:25:14 IST" duration-ms="22101">
+    <groups>
+    </groups>
+    <test started-at="2025-06-18T14:24:51 IST" name="Default test" finished-at="2025-06-18T14:25:14 IST" duration-ms="22101">
+      <class name="com.chemia.analytical.base.etoetests.EStandaloneAtrTests">
+        <test-method is-config="true" signature="driverSetupAndLaunchAppication()[pri:0, instance:com.chemia.analytical.base.etoetests.EStandaloneAtrTests@557caf28]" started-at="2025-06-18T14:24:52 IST" name="driverSetupAndLaunchAppication" finished-at="2025-06-18T14:24:59 IST" duration-ms="7190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverSetupAndLaunchAppication -->
+        <test-method signature="TC_chemia_5_1_validate_ard_enable_publish_without_verification()[pri:-2, instance:com.chemia.analytical.base.etoetests.EStandaloneAtrTests@557caf28]" started-at="2025-06-18T14:24:59 IST" name="TC_chemia_5_1_validate_ard_enable_publish_without_verification" finished-at="2025-06-18T14:25:11 IST" duration-ms="12692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_validate_ard_enable_publish_without_verification -->
+        <test-method is-config="true" signature="doingLogout()[pri:0, instance:com.chemia.analytical.base.etoetests.EStandaloneAtrTests@557caf28]" started-at="2025-06-18T14:25:11 IST" name="doingLogout" finished-at="2025-06-18T14:25:12 IST" duration-ms="184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doingLogout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.chemia.analytical.base.etoetests.EStandaloneAtrTests@557caf28]" started-at="2025-06-18T14:25:12 IST" name="tearDown" finished-at="2025-06-18T14:25:14 IST" duration-ms="1960" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.chemia.analytical.base.etoetests.EStandaloneAtrTests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
